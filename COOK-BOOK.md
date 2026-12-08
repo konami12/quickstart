@@ -24,7 +24,7 @@ $ git cz
 -   Para versiones productivas.
 -   Para versiones beta.
 
-> **Nota :** Estas opciones se ejecutarán automáticamente siempre que se mande un PR a la rama `beta` o `main` (en este caso, también actualiza las ramas develop y beta).
+> **Nota :** Estas opciones se ejecutarán automáticamente siempre que se haga merge de un PR a la rama `beta` o `main`; un PR cerrado sin merge no genera release (en el caso de `main`, también actualiza las ramas develop y beta).
 
 ### Templates para
 
